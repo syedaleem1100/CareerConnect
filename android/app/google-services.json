@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111056620494",
+    "project_id": "careerconnect-983a6",
+    "storage_bucket": "careerconnect-983a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111056620494:android:19084c8cc909cff21c799f",
+        "android_client_info": {
+          "package_name": "com.careerconnect.career_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-JycKRDlSuwjD7LwXbdh24vkE_SRLlpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
